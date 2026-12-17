@@ -1,0 +1,19 @@
+# fieldservice-searchable-logs
+
+> Ship and search structured field-service work-order logs from Python.
+
+## What this repository proves
+
+User outcome: A typed work-order workflow that records dispatch evidence and searches it by storefront.
+Use case: field-service-observability
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `logs.ingest`
+
+Infrai capabilities used: logs.ingest, logs.search, account.whoami
+Runnable entry points: see README.md
+Verification sources: `test_field_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
